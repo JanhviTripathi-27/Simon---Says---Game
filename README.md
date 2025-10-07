@@ -1,0 +1,1 @@
+This is a web-based implementation of the classic Simon Says memory game, designed to challenge your pattern recognition and short-term memory skills. The goal is simple: correctly repeat the sequence of lights and sounds demonstrated by the game to advance and increase your score!
